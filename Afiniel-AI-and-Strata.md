@@ -11,7 +11,7 @@
 
 ## Starting a model
 
-Open **Afiniel AI → Strata**, pick a model and press **Start Strata**. Afiniel shows Strata's plan first:
+Open **Afiniel AI → Strata**, pick a model and press **Start model**. Afiniel shows Strata's plan first:
 what will be downloaded, how big it is and whether it fits. Nothing is downloaded or started until you say yes.
 
 ## Strata on another computer

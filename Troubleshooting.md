@@ -4,6 +4,11 @@
 
 Open **Afiniel AI** and start a model, or enter the address of Strata on another PC.
 
+If Strata says it cannot open `dense.txt`, it could not open a file it uses to speed up replies.
+In Afiniel 1.3.3, **Review retry with drafting off** shows a launch plan for the same model.
+Strata saves the drafting choice for that model, and replies may be slower. Expand **Strata log**
+for the original error and engine log path.
+
 ### "This PC can't run Strata"
 
 Your graphics card is not one Strata supports. Use Strata on another computer in your network, or an
