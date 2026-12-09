@@ -20,6 +20,10 @@ the agent later never changes chats you already had.
 
 ## Skills
 
+From 1.3.3, choose **Use in chat** in the Skills window or start a message with a skill name such
+as `$code-review`. Afiniel loads that skill before replying and shows it in the reply's tool
+activity. The active chat's agent, workspace and tool settings determine which skills you can use.
+
 Skills are instruction packs (a `SKILL.md` file) that Afiniel loads when a task fits, for example a
 house style for writing or a checklist for reviews.
 
