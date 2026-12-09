@@ -24,6 +24,9 @@ Folder access is available in the desktop app only.
 
 ## The Code window
 
+In 1.3.3, named code blocks appear under their file names. Console output stays in chat.
+Choose **Review code** to draft a review request for the active file, then choose **Ask**.
+
 **Code** opens code from replies as files you can read, edit and copy.
 
 - Run **Python, JavaScript, TypeScript or SQL** with **Ctrl+Enter**. Code runs in a sandbox with no
