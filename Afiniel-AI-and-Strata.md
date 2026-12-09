@@ -11,7 +11,9 @@
 
 ## Starting a model
 
-Open **Afiniel AI → Strata**, pick a model and press **Start model**. Afiniel shows Strata's plan first:
+In 1.3.3, open **Afiniel AI → Strata**, pick a model and press **Review launch plan**. Afiniel
+shows the reported model and engine downloads before asking you to start. It checks the model
+at the local address Strata reports after launch.
 what will be downloaded, how big it is and whether it fits. Nothing is downloaded or started until you say yes.
 
 ## Strata on another computer

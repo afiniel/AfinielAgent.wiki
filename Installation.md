@@ -8,7 +8,7 @@
    then **Run anyway**.
 3. Click **Finish**. If Strata is missing and your graphics card can run it, Setup offers to download
    it. It always asks first.
-4. In Afiniel, open **Afiniel AI → Strata**, pick a model and press **Start model**. Afiniel shows the
+4. In Afiniel, open **Afiniel AI → Strata**, pick a model and press **Review launch plan** in 1.3.3. Afiniel shows the
    download size and whether the model fits your PC, and downloads nothing until you say yes.
 
 Afiniel installs for your Windows account only, so it does not need administrator rights.
