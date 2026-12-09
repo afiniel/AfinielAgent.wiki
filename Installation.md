@@ -7,7 +7,7 @@
 2. Run it. Windows SmartScreen may warn you because the installer is not signed. Click **More info**,
    then **Run anyway**.
 3. Click **Finish**. If Strata is missing and your graphics card can run it, Setup offers to download
-   it. It always asks first.
+   it. Afiniel 1.3.3 offers Strata desktop 0.2.29. Setup asks first and verifies the download before opening it.
 4. In Afiniel, open **Afiniel AI → Strata**, pick a model and press **Review launch plan** in 1.3.3. Afiniel shows the
    download size and whether the model fits your PC, and downloads nothing until you say yes.
 
