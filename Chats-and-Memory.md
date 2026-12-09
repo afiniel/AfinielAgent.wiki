@@ -5,6 +5,7 @@
 - **Edit** a message you sent, or **regenerate** a reply, then switch between versions with `‹ 1 / 2 ›`.
 - **Fork** under any message opens a new chat with everything up to that message. The original stays as it was.
 - **Copy** a reply, or have it **read aloud** when a local voice service (Speaches) is running.
+- In 1.3.3, tables in replies show as real tables. If a small model squeezes a table onto one line, Afiniel splits it back into rows. Wide tables scroll sideways.
 
 ## Temporary chat
 
