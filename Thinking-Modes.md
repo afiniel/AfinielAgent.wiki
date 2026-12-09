@@ -1,7 +1,17 @@
 # Thinking Modes
 
 Afiniel Intelligence has six modes. Each one sets how deeply Afiniel thinks and which tools it keeps ready.
-Pick one next to the message box.
+
+## Auto
+
+Since 1.3.3, new chats use **Auto**. Afiniel picks the mode for each message by itself: code goes to
+Build, errors to Investigate, security questions to Security, recent facts to Research and
+explanations to Explain. Greetings and short everyday questions are answered right away, without
+thinking first. A short reply such as 2 or yes keeps the mode of the message before it. The Auto
+card shows which mode it picked for your last message.
+
+To choose a mode yourself, open **Choose a mode yourself** under Auto. Picking a mode turns Auto off
+for that chat.
 
 | Mode | Best for |
 | --- | --- |

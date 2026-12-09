@@ -14,7 +14,7 @@ computer later (see [[Afiniel AI and Strata]]).
 
 ## Your first message
 
-1. Pick an **Afiniel Intelligence** mode. Everyday is the default (see [[Thinking Modes]]).
+1. New chats use **Auto**, which picks the best mode for each message. You can also choose a mode yourself (see [[Thinking Modes]]).
 2. Type your message and press **Enter**.
 3. Press **Esc** to stop a reply.
 
