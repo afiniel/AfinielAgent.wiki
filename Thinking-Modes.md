@@ -10,7 +10,7 @@ explanations to Explain. Greetings and short everyday questions are answered rig
 thinking first. A short reply such as 2 or yes keeps the mode of the message before it. The Auto
 card shows which mode it picked for your last message.
 
-From 1.3.4 (the next release) Auto weighs every clue in the message and looks at attached files too: attach a code
+Since 1.3.4 Auto weighs every clue in the message and looks at attached files too: attach a code
 file and say "Fix this", and it picks Build; attach a log file and it picks Investigate. Models that
 write their thinking inside the answer now show it live in the folded Reasoning section.
 
