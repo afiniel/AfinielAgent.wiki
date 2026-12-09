@@ -36,9 +36,9 @@ sign-up, and your chats are saved only on your PC.
 
 - [[Thinking Modes]]: Everyday, Explain, Build, Investigate, Research and Security.
 - [[Chats and Memory]]: editing, forks, temporary chats, Compact chat, search and memory.
-- [[Workspaces, Agents and Skills]]: organize your work and save helpers you use often.
+- [[Workspaces, Agents and Skills|Workspaces-Agents-and-Skills]]: organize your work and save helpers you use often.
 - [[Tools and MCP Servers]]: web search, the tools catalog and how approvals work.
-- [[Files, Folders and Code]]: attachments, document search, folder access and the code sandbox.
+- [[Files, Folders and Code|Files-Folders-and-Code]]: attachments, document search, folder access and the code sandbox.
 - [[Server Mode]]: share your models with family or a team in their browser.
 - [[Keyboard Shortcuts]]
 - [[Privacy and Your Data]]
