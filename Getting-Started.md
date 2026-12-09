@@ -20,6 +20,8 @@ computer later (see [[Afiniel AI and Strata]]).
 
 The **model picker** at the top shows which model answers. A green dot means it is running.
 
+Since 1.3.3 Afiniel has a warmer look with smooth animations: messages glide in, the fox avatar pulses while it answers and a cursor shows where it is writing. If you prefer a still screen, turn off **Animation effects** in Windows Settings (Accessibility, Visual effects) and Afiniel stands still too.
+
 ## When something goes wrong
 
 Problems are shown in plain words with one button that fixes them, such as **Open Afiniel AI** or
