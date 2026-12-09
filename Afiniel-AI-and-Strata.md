@@ -42,4 +42,9 @@ Strata's own commands, such as `status`, `doctor` or `models list --installed`.
 - Anything that changes something asks in a Windows dialog that shows the exact command.
 - Interactive commands such as `monitor`, `code` and `serve` are not allowed there.
 
+From 1.3.3, **Copy** copies selected text or all terminal output. **Paste** inserts the first line
+of clipboard text at the prompt so you can edit it and press **Enter** when ready. Use
+**Ctrl+Shift+C** to copy or **Ctrl+V** to paste. **Ctrl+C** still stops a command when
+nothing is selected.
+
 The terminal is available in the desktop app only.
