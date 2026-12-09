@@ -1,0 +1,32 @@
+# Files, Folders and Code
+
+## Attachments
+
+Attach pictures and up to 10 files per message: text, code, PDF, Word, Excel, PowerPoint,
+OpenDocument and RTF. Text is extracted on your PC; nothing is uploaded anywhere.
+
+## Search folders
+
+**Files → Search folders** lets Afiniel search and quote your documents or a code project. You pick
+the folder in a Windows dialog. Afiniel only reads these files and keeps its index on your PC.
+
+## Folder access
+
+**Files → Folder access** gives Afiniel chosen rights on a folder you pick:
+
+- **Read**: list, read and find files.
+- **Write**: save files, after you approve each change. The old version is kept as a backup.
+  Programs and shortcuts are never written.
+- **PowerShell**: run commands in that folder. Windows shows every command and asks you each time.
+
+Afiniel cannot delete or move files, and every action is written to an activity log.
+Folder access is available in the desktop app only.
+
+## The Code window
+
+**Code** opens code from replies as files you can read, edit and copy.
+
+- Run **Python, JavaScript, TypeScript or SQL** with **Ctrl+Enter**. Code runs in a sandbox with no
+  network and no access to your files, with a time limit and a **Stop** button.
+- **HTML and SVG** get a safe preview.
+- The **Build** mode can run code itself to test what it wrote.

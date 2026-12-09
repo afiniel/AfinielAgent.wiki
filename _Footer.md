@@ -1,0 +1,1 @@
+Afiniel Agent · [Download](https://github.com/afiniel/AfinielAgent/releases/latest) · [Discord](https://discord.gg/gYVgvsbApp) · [Sponsor](https://github.com/sponsors/afiniel) · [Report a problem](https://github.com/afiniel/AfinielAgent/issues)
