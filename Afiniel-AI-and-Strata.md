@@ -15,6 +15,9 @@ In 1.3.3, open **Afiniel AI → Strata**, pick a model and press **Review launch
 shows the reported model and engine downloads before asking you to start. It checks the model
 at the local address Strata reports after launch.
 Expand **Launch options** to change context, pictures, port or the optional speed settings.
+While a model starts, the launcher shows Strata's current step and any reported percentage.
+**Strata log** opens on failure. Select **Copy log** to copy Afiniel's captured output.
+The engine log file's location appears when Strata reports it.
 what will be downloaded, how big it is and whether it fits. Nothing is downloaded or started until you say yes.
 
 ## Strata on another computer
