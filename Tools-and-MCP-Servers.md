@@ -23,6 +23,8 @@ MCP servers give Afiniel extra tools, such as working with files, Git, a browser
   to a tested version.
 - If a server needs something installed first (such as Node or uv), Afiniel installs it for you after asking.
 - You can also add your own servers.
+- In 1.3.3, when a server's tool refuses a value (for example a country code it names differently),
+  Afiniel shows the model what the tool accepts, so it tries again instead of giving up.
 
 ## Approvals
 
