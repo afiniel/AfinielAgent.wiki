@@ -16,7 +16,9 @@ the folder in a Windows dialog. Afiniel only reads these files and keeps its ind
 
 - **Read**: list, read and find files.
 - **Write**: save files, after you approve each change. The old version is kept as a backup.
-  Programs and shortcuts are never written.
+  Programs and shortcuts are never written. From 1.3.4 (the next release) Afiniel can also change one part of
+  an existing file: the approval card shows the exact old and new text, and afterwards the reply
+  says how many lines were added and removed.
 - **PowerShell**: run commands in that folder. Windows shows every command and asks you each time.
 
 Afiniel cannot delete or move files, and every action is written to an activity log.
